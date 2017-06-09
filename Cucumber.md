@@ -1,6 +1,6 @@
 cucumber java tutorial
 cucumber java habrahabr
-cucumber java for acceptane tests example
+cucumber java for acceptance tests example
 
 !!!
 https://www.tutorialspoint.com/cucumber/
@@ -12,4 +12,8 @@ http://www.dokwork.ru/2015/08/cucumber.html
 
 
 https://cucumber.io/docs/reference/jvm#java
+
+!!! cucumber feature file best practices
+https://blog.codeship.com/cucumber-best-practices/
+
 
