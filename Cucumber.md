@@ -18,4 +18,6 @@ https://blog.codeship.com/cucumber-best-practices/
 
 http://www.hascode.com/2014/12/bdd-testing-with-cucumber-java-and-junit/
 
+http://agileforall.com/just-enough-regular-expressions-for-cucumber/
+
 
